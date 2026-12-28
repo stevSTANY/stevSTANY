@@ -1,8 +1,8 @@
 <img src="images/banniere.svg" width="100%" alt="stevSTANY : domotique, réseau et petites applis">
 
-Salut ! Je fais des outils gratuits pour suivre sa maison et son réseau, d'abord pour chez moi, puis pour les autres.
+Salut ! Je crée des outils gratuits et open source pour garder un œil sur sa maison et son réseau.
 
-*Hi! I build free tools for home automation and home networks. Every project has an English README.*
+*Hi! I build free, open source tools to keep an eye on your home and network. Every project has an English README.*
 
 ## Mes projets
 
