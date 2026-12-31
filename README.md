@@ -1,8 +1,8 @@
 <img src="images/banniere.svg" width="100%" alt="stevSTANY : domotique, réseau et petites applis">
 
-Salut ! Je crée des outils gratuits et open source pour garder un œil sur sa maison et son réseau.
+Salut ! Je crée des outils gratuits et open source pour garder un œil sur sa maison et son réseau, et des petites applis pour consoles.
 
-*Hi! I build free, open source tools to keep an eye on your home and network. Every project has an English README.*
+*Hi! I build free, open source tools to keep an eye on your home and network, and small apps for game consoles. Every project has an English README.*
 
 ## Mes projets
 
@@ -33,6 +33,14 @@ Salut ! Je crée des outils gratuits et open source pour garder un œil sur sa m
       <b><a href="https://github.com/stevSTANY/ha-sica-electricite">Sica Électricité</a></b> · Home Assistant<br>
       Relevés, factures et consommation d'électricité, en lecture seule. Projet non officiel.<br>
       <a href="https://github.com/stevSTANY/ha-sica-electricite/blob/main/README.en.md">English</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/reload.svg" width="56" alt=""><br>
+      <b><a href="https://github.com/stevSTANY/kaihen-reload-overlay">KaiHEN Reload</a></b> · C++<br>
+      Un overlay pour recharger kaiHEN sans redémarrer la console. Projet non officiel.<br>
+      <a href="https://github.com/stevSTANY/kaihen-reload-overlay/releases/latest">Télécharger</a> · <a href="https://github.com/stevSTANY/kaihen-reload-overlay#readme">English</a>
     </td>
   </tr>
 </table>
