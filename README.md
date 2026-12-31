@@ -1,4 +1,4 @@
-<img src="images/banniere.svg" width="100%" alt="stevSTANY : domotique, réseau et petites applis">
+<img src="images/banniere.svg" width="100%" alt="stevSTANY : domotique, réseau et consoles">
 
 Salut ! Je crée des outils gratuits et open source pour garder un œil sur sa maison et son réseau, et des petites applis pour consoles.
 
